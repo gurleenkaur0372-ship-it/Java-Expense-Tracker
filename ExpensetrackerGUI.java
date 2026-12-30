@@ -66,7 +66,7 @@ public class ExpensetrackerGUI extends JFrame {
 
         tableModel = new DefaultTableModel(
             new Object[]{"Amount", "Description", "Category", "Date"}, 0) {
-
+            @Override
             public boolean isCellEditable(int row, int column) {
                 return false;
             }
